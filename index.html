@@ -99,7 +99,16 @@
             background-color: #F2E8DA;
             color: #3E3021;
         }
-    </style>
+    .hc-back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-radius:999px;font-size:14px;font-weight:500;color:inherit;text-decoration:none;white-space:nowrap}
+.hc-back:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.hc-back:focus-visible,.hc-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.hc-bar{direction:rtl;padding:6px 16px}
+@media print{.hc-back,.hc-bar{display:none!important}}
+.hc-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.hc-links a{width:40px;height:40px;display:inline-grid;place-items:center;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:50%;color:inherit;text-decoration:none}
+.hc-links a:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.hc-links svg{width:20px;height:20px}
+</style>
 <link rel="stylesheet" href="/index.css">
 </head>
 <body class="flex h-screen min-h-dvh overflow-hidden font-sans">
@@ -158,6 +167,7 @@
             </div>
         </div>
         
+        <div class="px-6 pb-4 relative z-10"><a class="hc-back" href="https://healcono.vercel.app/"><span aria-hidden="true">→</span>بازگشت به کافه هلکانو</a></div>
         <nav class="px-4 pb-4 space-y-1.5 flex-1 overflow-y-auto relative z-10 scrollbar-hide">
             <button onclick="switchTab('proposal')" class="nav-item group w-full flex items-center gap-3 px-4 py-3.5 rounded-xl text-sm font-medium transition-all duration-300 text-primary-200 hover:text-white hover:bg-primary-700/50" data-tab="proposal">
                 <i data-lucide="map" class="w-5 h-5 transition-transform group-hover:scale-110"></i> <span>دفاع از پروپوزال</span>
@@ -201,6 +211,13 @@
                  </div>
             </div>
             
+            <div class="relative z-10 text-teal-100"><div class="hc-links" role="group" aria-label="راه‌های تماس هلکانو">
+  <a href="https://t.me/healcono" target="_blank" rel="noopener noreferrer" aria-label="تلگرام" title="تلگرام @healcono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-4 5 4zM9 13l9-6"/></svg></a>
+  <a href="https://www.youtube.com/@healcono" target="_blank" rel="noopener noreferrer" aria-label="یوتیوب" title="یوتیوب @healcono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12c0-3 .3-5 1-5.7C4.3 5.5 7 5 12 5s7.7.5 8.5 1.3c.7.7 1 2.7 1 5.7s-.3 5-1 5.7c-.8.8-3.5 1.3-8.5 1.3s-7.7-.5-8.5-1.3c-.7-.7-1-2.7-1-5.7zM10 9v6l5-3z"/></svg></a>
+  <a href="https://www.aparat.com/Healcono" target="_blank" rel="noopener noreferrer" aria-label="آپارات" title="آپارات Healcono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM10 8.5v7l6-3.5z"/></svg></a>
+  <a href="mailto:healcono@gmail.com" aria-label="ایمیل" title="healcono@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></a>
+</div></div>
+
             <div class="pt-3.5 border-t border-white/5 text-justify relative z-10">
                 <p class="text-[10px] text-primary-200/50 leading-relaxed font-light">
                     تهیه شده به سفارش <span class="text-primary-100/70 font-medium hover:text-teal-100 transition-colors duration-300 cursor-default">معاونت پژوهشی دانشکده علوم پزشکی دانشگاه تربیت مدرس</span>
