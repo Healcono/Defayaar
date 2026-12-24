@@ -11,7 +11,7 @@ h1:focus{outline:none}
 small{display:block;color:var(--soft);font-size:13px;line-height:1.7}
 .ic{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .view:not([hidden]){animation:in .25s ease-out}
-@keyframes in{from{opacity:0;transform:translateY(6px)}}
+@keyframes in{from{opacity:0}}
 .page{max-width:680px;margin:0 auto;padding:20px 18px 32px;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
 
 /* splash */
